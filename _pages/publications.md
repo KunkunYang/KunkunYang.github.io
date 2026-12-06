@@ -4,6 +4,11 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+* <b>A comprehensive review of Embodied Artificial Intelligence from finance and management perspective</b><br>
+Wenping Zhang, Chengwen Hou, Zekun Yang, Qiao Niu, Xuanlin Ma, Hang Cao.
+<b>Pattern Recognition</b><i>, 2026, Volume 179, Part C, 113722</i>.
+[[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S0031320326006874)
+
 * <b>Remapping the Territories and the Deterritorialization of Roberto Bolaño</b><br>
 Xuanlin Ma, Yanfen Huang, Zekun Yang.
 <i>Digital Humanities 2026.</i> <b>DH 2026</b>.
