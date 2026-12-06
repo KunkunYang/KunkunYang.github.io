@@ -12,7 +12,7 @@ Fall Semester (Sep. - Dec.), 2024 - Now, *School of Information Resource Managem
 Spring Semester (Feb. - Jul.), 2024 - Now, *School of Information Resource Management, Renmin University of China*
 
 * Instructor of Graduate Course <b>Natural Language Processing and Application</b><br>
-Fall Semester (Sep. - Dec.), 2023 - Now, Spring Semester (Feb. - Jul.), 2023, *School of Information Resource Management, Renmin University of China*
+Spring Semester (Feb. - Jul.), 2023 - Now, *School of Information Resource Management, Renmin University of China*
 
 * Instructor of Undergraduate Course <b>Introduction to Digital Culture</b><br>
 Fall Semester (Sep. - Dec.), 2022 - Now, *School of Information Resource Management, Renmin University of China*
