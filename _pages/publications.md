@@ -30,7 +30,7 @@ Jingyi He, Lei Zhong, Beibei Li, Chang Liu, Xinyu Liu, Yuxin Peng, Yanfen Huang,
 [[Paper]](https://zenodo.org/records/21495909)
 
 * <b>Digitizing the Painting Gallery of the Summer Palace Long Corridor: An Image Narrative Perspective</b><br>
-Ziyu Fu, Zekun Yang, Ming Ma.
+Ziyu Fu, Ming Ma, Zekun Yang.
 <i>Annual International Conference on Digital Humanities for East Asia Classics 2026.</i> <b>DHEAC 2026</b>. (Best Paper Award)
 
 * <b>西班牙语地区数字人文研究演进（1998—2023）——兼与中国的对比考察</b><br>
