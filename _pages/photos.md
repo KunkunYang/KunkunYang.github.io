@@ -7,13 +7,13 @@ author_profile: true
 <table align="center">
   <tr>
         <td align="center">
-<a href='https://postimg.cc/H8xYDyfR' target='_blank'><img src='https://i.postimg.cc/H8xYDyfR/CA-2026-Fall.png' border='0' alt='CA-2026-Fall'></a>
+<a href='https://postimg.cc/H8xYDyfR' target='_blank'><img src='https://i.postimg.cc/H8xYDyfR/CA-2026-Fall.png' border='0' alt='CA-2026-Fall' width="300"></a>
       </a>
       <br>
       <span>Cultural Analytics, Fall 2026</span>
     </td>
     <td align="center">
-<a href='https://postimg.cc/HjZW06MH' target='_blank'><img src='https://i.postimg.cc/HjZW06MH/IDC-2026-Fall.png' border='0' alt='IDC-2026-Fall'></a>
+<a href='https://postimg.cc/HjZW06MH' target='_blank'><img src='https://i.postimg.cc/HjZW06MH/IDC-2026-Fall.png' border='0' alt='IDC-2026-Fall' width="300"></a>
       </a>
       <br>
       <span>Introduction to Digital Culture, Fall 2026</span>
