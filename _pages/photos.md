@@ -14,7 +14,7 @@ author_profile: true
       <br>
       <span>"Boarder Area of a Great Country" field study</span>
         <br>
-      <i>Yarkant, Xinjiang, China, July 2024</i>
+      <i>Jingyu, Jilin, China, July 2024</i>
     </td>
     <td align="center">
 <a href="https://postimg.cc/ygxGpQzN" target="_blank"><img src="https://i.postimg.cc/ygxGpQzN/2023-08-28-21-41-IMG-3113.png" alt="2023-08-28-21-41-IMG-3113" width="300">
