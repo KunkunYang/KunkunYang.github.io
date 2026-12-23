@@ -5,6 +5,20 @@ permalink: /photos/
 author_profile: true
 ---
 ## Important Event Photos
+
+<table align="center">
+  <tr>
+        <td align="center">
+<a href="https://postimg.cc/23qJ4Kwh" target="_blank"><img src="https://i.postimg.cc/23qJ4Kwh/2026-10-18-14-59.png" alt="2026-10-18-14-59" width="300">
+      </a>
+      <br>
+      <span>With the RUC ice hockey team at my first match as supervisor</span>  
+      <br>
+        <i>Beijing, China, October 2026</i>
+  </tr>
+</table>
+
+
 <table align="center">
   <tr>
         <td align="center">
