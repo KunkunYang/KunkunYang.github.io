@@ -9,10 +9,12 @@ author_profile: true
 <table align="center">
   <tr>
         <td align="center">
-<a href="https://postimg.cc/SYzvknsG" target="_blank"><img src="https://i.postimg.cc/SYzvknsG/2023-07-10-16-37-IMG-0760.png" alt="2023-07-10-16-37-IMG-0760" width="300">
+<a href="https://postimg.cc/MfjFqnT1" target="_blank"><img src="https://i.postimg.cc/MfjFqnT1/2024-07-30-01-49-IMG-4544.jpg" alt="2024-07-30-01-49-IMG-4544" width="300">
       </a>
       <br>
-      <span>At DH 2023, July 2023</span>
+      <span>"Boarder Area of a Great Country" field study</span>
+        <br>
+      <i>Yarkant, Xinjiang, China, July 2024</i>
     </td>
     <td align="center">
 <a href="https://postimg.cc/ygxGpQzN" target="_blank"><img src="https://i.postimg.cc/ygxGpQzN/2023-08-28-21-41-IMG-3113.png" alt="2023-08-28-21-41-IMG-3113" width="300">
@@ -20,7 +22,7 @@ author_profile: true
       <br>
       <span>Visiting Muqam Cultural Center</span>  
       <br>
-        <i>Yarkant, Xinjiang, China, July 2022</i>
+        <i>Yarkant, Xinjiang, China, August 2023</i>
     </td>
   </tr>
 </table>
