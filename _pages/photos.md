@@ -4,6 +4,28 @@ title: "Photos"
 permalink: /photos/
 author_profile: true
 ---
+## Important Event Photos
+
+
+<table align="center">
+  <tr>
+        <td align="center">
+<a href="https://postimg.cc/SYzvknsG" target="_blank"><img src="https://i.postimg.cc/SYzvknsG/2023-07-10-16-37-IMG-0760.png" alt="2023-07-10-16-37-IMG-0760" width="300">
+      </a>
+      <br>
+      <span>At DH 2023, July 2023</span>
+    </td>
+    <td align="center">
+<a href="https://postimg.cc/ct8b0vHw" target="_blank"><img src="https://i.postimg.cc/ct8b0vHw/2022-07-12-14-02-IMG-3830.jpg" alt="2022-07-12-14-02-IMG-3830" width="300">
+      </a>
+      <br>
+      <span>Visiting the oldest campus of Renmin University of China, July 2022</span>
+    </td>
+  </tr>
+</table>
+
+
+
 ## Class Photos at Renmin University of China
 
 <table align="center">
