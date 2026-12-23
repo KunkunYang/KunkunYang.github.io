@@ -11,7 +11,7 @@ author_profile: true
 <a href="https://postimg.cc/K4KVnHN3" target="_blank"><img src="https://i.postimg.cc/K4KVnHN3/2026-07-29-13-03.jpg" alt="2026-07-29-13-03" width="300">
       </a>
       <br>
-      <span>"At DH 2026</span>
+      <span>At DH 2026</span>
         <br>
       <i>Daejeon, Republic of Korea, July 2026</i>
     </td>
