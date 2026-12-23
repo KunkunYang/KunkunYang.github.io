@@ -69,7 +69,7 @@ author_profile: true
 <a href="https://postimg.cc/MfjFqnT1" target="_blank"><img src="https://i.postimg.cc/MfjFqnT1/2024-07-30-01-49-IMG-4544.jpg" alt="2024-07-30-01-49-IMG-4544" width="300">
       </a>
       <br>
-      <span>"Boarder Area of a Great Country" field study</span>
+      <span>"Border Area of a Great Country" field study</span>
         <br>
       <i>Jingyu, Jilin, China, July 2024</i>
     </td>
