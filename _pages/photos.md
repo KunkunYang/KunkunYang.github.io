@@ -15,6 +15,7 @@ author_profile: true
       <span>With the RUC ice hockey team at my first match as supervisor</span>  
       <br>
         <i>Beijing, China, October 2026</i>
+    </td>
   </tr>
 </table>
 
