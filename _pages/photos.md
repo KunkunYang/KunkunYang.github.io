@@ -1,9 +1,11 @@
 ---
 layout: archive
-title: "Class Photos at Renmin University of China"
+title: "Photos"
 permalink: /photos/
 author_profile: true
 ---
+## Class Photos at Renmin University of China
+
 <table align="center">
   <tr>
         <td align="center">
