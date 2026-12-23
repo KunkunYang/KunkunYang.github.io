@@ -5,6 +5,27 @@ permalink: /photos/
 author_profile: true
 ---
 ## Important Event Photos
+<table align="center">
+  <tr>
+        <td align="center">
+<a href="https://postimg.cc/K4KVnHN3" target="_blank"><img src="https://i.postimg.cc/K4KVnHN3/2026-07-29-13-03.jpg" alt="2026-07-29-13-03" width="300">
+      </a>
+      <br>
+      <span>"At DH 2026</span>
+        <br>
+      <i>Daejeon, Republic of Korea, July 2026</i>
+    </td>
+    <td align="center">
+<a href="https://postimg.cc/p5n6RmT1" target="_blank"><img src="https://i.postimg.cc/p5n6RmT1/2025-06-23-21-56-IMG-6792.jpg" alt="2025-06-23-21-56-IMG-6792" width="300">
+      </a>
+      <br>
+      <span>Celebrating the graduation of my first cohort of undergraduates</span>  
+      <br>
+        <i>Beijing, China, June 2025</i>
+    </td>
+  </tr>
+</table>
+
 
 <table align="center">
   <tr>
