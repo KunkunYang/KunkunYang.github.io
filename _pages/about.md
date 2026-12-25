@@ -19,6 +19,7 @@ redirect_from:
 
 
 # Recent News
+* September, 2026. I served on the organizing team of the 1st International Digital Humanities Festival for University Students 2026 (DHFUS 2026).
 * August, 2026. I was promoted to Associate Professor.
 * July, 2026. I presented two long paper, one short paper, and one poster at Digital Humanities 2026 (DH 2026).
 * July, 2026. I presented the paper "Digitizing the Painting Gallery of the Summer Palace Long Corridor: An Image Narrative Perspective" at the Annual International Conference on Digital Humanities for East Asia Classics 2026 (DHEAC 2026) and won the Best Paper Award.
