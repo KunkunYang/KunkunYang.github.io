@@ -28,7 +28,7 @@ author_profile: true
       <br>
       <span>At DH 2026</span>  
       <br>
-        <i>Daejeon, Republic of Korea, June 2025</i>
+        <i>Daejeon, Republic of Korea, July 2026</i>
     </td>
     <td align="center">
 <a href="https://postimg.cc/Fkg0yvn4" target="_blank"><img src="https://i.postimg.cc/Fkg0yvn4/2026-07-05.jpg" alt="2026-07-05" width="300">
