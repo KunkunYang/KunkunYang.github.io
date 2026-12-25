@@ -13,7 +13,7 @@ author_profile: true
       <br>
       <span>Lingguo Meng 孟令国</span>
       <br>
-      <span>2024-</span>
+      <span>2024 - Now</span>
       <br>
       <span>Digital Humanities Theory, Cultural Heritage, Digital Memory</span>
     </td>
@@ -31,7 +31,7 @@ author_profile: true
       <br>
       <span>Chao Chen 陈超</span>
       <br>
-      <span>2025-</span>
+      <span>2025 - Now</span>
       <br>
       <span>AI4Humanities, Ancient Chinese Characters</span>
     </td>
@@ -45,7 +45,7 @@ author_profile: true
       <br>
       <span>Zhengyao Shan 单政瑶</span>
       <br>
-      <span>2025-</span>
+      <span>2025 - Now</span>
       <br>
       <span>MlisDA in progress, Employee at Shouqi Group</span>
     </td>
@@ -59,7 +59,7 @@ author_profile: true
       <br>
       <span>Xuanlin Ma 马玄霖</span>
       <br>
-      <span>2024-</span>
+      <span>2024 - Now</span>
       <br>
       <span>Digital Humanities, Distant Reading</span>
     </td>
@@ -73,7 +73,7 @@ author_profile: true
       <br>
       <span>Limai Kai 凯丽麦</span>
       <br>
-      <span>2022-2024, Master (co-supervised with Prof. Hui Yan)</span>
+      <span>2022 - 2024, Master (co-supervised with Prof. Hui Yan)</span>
       <br>
       <span>Intangible Cultural Heritage, Xinjiang Uyghur Muqam</span>
     </td>
