@@ -13,7 +13,7 @@ author_profile: true
       <br>
       <span>Lingguo Meng 孟令国</span>
       <br>
-      <span>2024 - Now</span>
+      <span>2024 - Now (co-supervised with Prof. Ming Ren)</span>
       <br>
       <span>Digital Humanities Theory, Cultural Heritage, Digital Memory</span>
     </td>
